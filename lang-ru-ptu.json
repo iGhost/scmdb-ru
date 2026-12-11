@@ -1,13 +1,13 @@
 {
-  "version": "5.0.0-ptu.13392454",
+  "version": "5.0.0-ptu.13405004",
   "sourceLanguage": "en",
   "targetLanguage": "ru",
-  "keyCount": 5190,
+  "keyCount": 5198,
   "stats": {
-    "total": 5190,
+    "total": 5198,
     "translated": 3227,
     "missing": 2,
-    "noLocKey": 1887,
+    "noLocKey": 1895,
     "placeholderFallback": 74,
     "lengthFallback": 0,
     "mismatch": 272,
@@ -4160,6 +4160,10 @@
       "en": "Too Much Gun",
       "tr": "СЛИШКОМ МНОГО ОРУЖИЯ"
     },
+    "Hockrow_RecoverItem_Teachs_Title_001": {
+      "en": "Tools Stolen from Teach's",
+      "tr": "ИНСТРУМЕНТЫ, УКРАДЕННЫЕ ИЗ TEACH'S"
+    },
     "Eckhart_EscortShips_S_title": {
       "en": "Top Tier Operator Needed",
       "tr": "ТРЕБУЕТСЯ СПЕЦИАЛИСТ ВЫСШЕГО ЗВЕНА"
@@ -4247,10 +4251,6 @@
     "Foxwell_X2_ShipDefend_Title": {
       "en": "Urgent - Ship Under XenoThreat Attack",
       "tr": "СРОЧНО — КОРАБЛЬ ПОДВЕРГСЯ АТАКЕ XENOTHREAT"
-    },
-    "UWC_Refuelling_BespokeCapital_Title": {
-      "en": "URGENT CAPITAL FLEET REFUEL",
-      "tr": "СРОЧНАЯ ДОЗАПРАВКА КАПИТАЛА ФЛОТА"
     },
     "UWC_Refueling_multiple_med_title_001": {
       "en": "URGENT CONVOY REFUEL",
@@ -8384,6 +8384,10 @@
       "en": "This gun is very big and very loud. Wikelo love it. Made it extra bright so that everyone can see how special this gun is. I think you will like this so bring me trade.",
       "tr": "Это оружие очень большое и очень громкое. Викело его любит. Сделал особенно ярким, чтобы все видели, какое особенное это оружие. Викело думает, вам понравится, так что принесите Викело обмен."
     },
+    "Hockrow_RecoverItem_Teachs_Desc_001": {
+      "en": "Hockrow Agency \\nCase File #RO4E57ES\\nLead Investigator: Arken Mallor\\n\\nCase Summary: \\nThe lead mechanic at Teach's Ship Shop, brother-to-the-owner Clarence Cleever, had to let a mechanic go a few weeks back, and the disgruntled ex-employee made off with his <EM4>personalized set of tools</EM4>. He's had them for decades and is very eager to see their return. That's why he has offered an extra incentive to speed their recovery - a <EM4>MISC PELICAN</EM4>. It's seems the original buyer was a no-show so their loss has become your gain.\\n\\nContract Investigator Actions:\\nRoute to <EM4>[LOCATION]</EM4>, recover the <EM4>missing tool set</EM4> and return them to <EM4>a delivery locker at Teach's Ship Shop</EM4>.\\n\\nAdditional Notes:\\nIt's unclear what hostilities you might encounter while investigating, so I leave it to you to ensure your own safety.",
+      "tr": "Hockrow Agency \\nДело #RO4E57ES\\nВедущий следователь: Аркен Маллор\\n\\nКраткое описание дела: \\nГлавному механику магазина кораблей Teach's, брату владельца Кларенсу Кливеру, несколько недель назад пришлось уволить одного из механиков. Обиженный бывший сотрудник прихватил с собой <EM4>именной набор инструментов</EM4> Кларенса. Этим набором он пользуется уже несколько десятилетий и очень хочет его вернуть. Поэтому за скорейший возврат он предлагает особую награду — <EM4>MISC PELICAN</EM4>. Похоже, изначальный покупатель за ним так и не явился, так что чужая потеря обернётся вашей выгодой.\\n\\nДействия по контракту следователя:\\nНаправляйтесь в локацию <EM4>[LOCATION]</EM4>, заберите <EM4>пропавший набор инструментов</EM4> и доставьте его <EM4>в камеру хранения магазина кораблей Teach's</EM4>.\\n\\nДополнительные примечания:\\nНеизвестно, с каким сопротивлением вы столкнётесь в ходе расследования, поэтому о своей безопасности позаботьтесь сами."
+    },
     "Eckhart_EscortShips_S_desc": {
       "en": "ECKHART SECURITY, LLC.\\nCONTRACTS & DISPATCH\\n\\nCONTRACT TYPE: Escort Ship\\nApproval code: = [APPROVAL_CODE]\\n\\nFOR IMMEDIATE PROCESSING\\n\\nThis contract should only be considered by the most capable of pilots. A highly valued client is currently under attack at <EM4>[LOCATION]</EM4> and requires immediate extraction. They’re sitting in the hangar ready to leave, but are unable to move until the hostile ships in the area have been neutralized. \\n\\nI don’t see the outlaws stopping any time soon and our client’s reporting they’re packing high-grade weaponry on their ships. This will be a test of your skill as much as your endurance. Assemble whoever you need and head there immediately to assist them.\\n\\nThis contract is non-negotiable.\\n\\nThis message may contain confidential, proprietary, privileged and/or private information. The information is intended to be for the use of the individual or entity designated above.",
       "tr": "ECKHART SECURITY, LLC.\\nКОНТРАКТЫ И КОРРЕСПОНДЕНЦИЯ\\n\\nТИП КОНТРАКТА: Сопровождение корабля\\nКод подтверждения: = [APPROVAL_CODE]\\n\\nДЛЯ НЕМЕДЛЕННОГО ИСПОЛНЕНИЯ\\n\\nЭтот контракт должен рассматриваться только самыми опытными пилотами. Высокопоставленный клиент в настоящее время подвергается нападению в локации <EM4>[LOCATION]</EM4> и нуждается в немедленном спасении. Он находится в ангаре, готовый к отлёту, но не может сдвинуться с места, пока враждебные корабли в этом районе не будут нейтрализованы. \\n\\nЯ не думаю, что преступники остановятся в ближайшее время, а наш клиент сообщает, что на их кораблях установлено высококлассное вооружение. Это станет проверкой не только ваших навыков, но и вашей выносливости. Соберите всех, кто вам нужен, и немедленно отправляйтесь туда, чтобы помочь клиенту.\\n\\nДанный контракт обсуждению не подлежит.\\n\\nЭто сообщение может содержать конфиденциальную, корпоративную, личную или не подлежащую разглашению информацию. Она предназначена для использования физическим или юридическим лицом, указанным выше."
@@ -8471,10 +8475,6 @@
     "Foxwell_X2_ShipDefend_Desc": {
       "en": "A distress beacon came in from <EM4>[LOCATION]</EM4> about a ship under attack from XenoThreat. The pilot reports that their shields are failing and they can't outrun the attackers.\\n\\nThe ship's a <EM4>[SHIP]</EM4>, but the pilot's Human, which  according to XenoThreat's twisted way of thinking, makes them a traitor to Humanity and a target for their hate.\\n\\nWe're looking for operators to head out there and do some good.\\n\\nEugene Walton\\nDispatcher, Foxwell Enforcement\\n'Security, Your Way'\\n\\nFoxwell Enforcement is a bonded security specialist licensed to operate throughout the UEE. We are always looking for new operators to join our family. If you or anyone you know is interested, please reach out to one of our contract representatives.",
       "tr": "Поступил сигнал бедствия из локации <EM4>[LOCATION]</EM4> — корабль подвергается нападению XenoThreat. Пилот сообщает, что щиты вышли из строя и оторваться от нападающих не получается.\\n\\nКорабль — <EM4>[SHIP]</EM4>, а пилот — человек. Согласно извращённой логике XenoThreat, это делает его предателем человечества и мишенью для их ненависти.\\n\\nМы ищем оперативников, которые отправятся туда и помогут в этой ситуации.\\n\\nЮджин Уолтон\\nДиспетчер, Foxwell Enforcement\\n\"Безопасность, Ваш путь\"\\n\\nFoxwell Enforcement — это компания по обеспечению безопасности, имеющая лицензию на работу на всей территории UEE. Мы всегда ищем новых сотрудников, которые присоединятся к нашей команде. Если вы или кто-то из ваших знакомых заинтересован, пожалуйста, свяжитесь с одним из наших представителей по контракту."
-    },
-    "UWC_Refuelling_BespokeCapital_Desc": {
-      "en": "DD here - I've got something special for you,\\n\\nI just received a ping from <EM4>[LOCATION]</EM4>. A strike force led by a [SHIP] just dropped into the system and are looking for a fast refuel before heading back out. \\n\\nThey  need [FUELTYPE] asap and will pay [REFUELREQUEST] for it. As a United Wayfarers Club contractor, you will also qualify for the UWC service fee listed above upon completion.\\n\\nI won't lie - I'm more than a little jealous. Getting up close and personal to a ship that big? Should be one to tell the grandkids about.\\n\\nDina Deloit\\nDispatch Hub\\nUnited Wayfarers Club\\n\"We’ve got your back\"",
-      "tr": "На связи ДД — у меня для вас кое-что особенное,\\n\\nМне только что пришёл сигнал из региона <EM4>[LOCATION]</EM4>. В систему только что вошла ударная группа во главе с кораблём [SHIP], и им нужна быстрая дозаправка перед вылетом обратно. \\n\\nИм как можно скорее требуется [FUELTYPE], и за это они заплатят [REFUELREQUEST]. Как исполнитель United Wayfarers Club вы по завершении также получите право на сервисный сбор UWC, указанный выше.\\n\\nНе буду врать — завидую вам, и немало. Оказаться вплотную к такому огромному кораблю? Будет что рассказать внукам.\\n\\nДина Делойт\\nДиспетчерский центр\\nUnited Wayfarers Club\\n\"Мы вас поддержим\""
     },
     "UWC_Refueling_multiple_med_desc_001": {
       "en": "Hey again,\\n\\nI've got a beacon at <EM4>[LOCATION]</EM4> and this one's a bit more complicated than usual. Got small convoy of ships requesting [FUELTYPE]. Impressive coordination and lack of planning to all need refueling at the same time. \\n\\nThe client will pay you at the rate of [REFUELREQUEST], and as a United Wayfarers Club contractor, you will also qualify for the UWC service fee listed above upon completion.\\n\\nHopefully since the area they're in is pretty safe, there shouldn't be too much trouble lurking, but these days you never know. Wouldn't hurt to get them back flying again as quick as you're able.\\n\\nHappy trails,\\n\\nDina Deloit\\nDispatch Hub\\nUnited Wayfarers Club\\n\"We’ve got your back\"",
@@ -13788,6 +13788,18 @@
       "en": "Havoc Scattergun",
       "tr": "Havoc Scattergun"
     },
+    "_noloc_item_Hellion \"Adder Camo\" Pistol": {
+      "en": "Hellion \"Adder Camo\" Pistol",
+      "tr": "Hellion \"Adder Camo\" Pistol"
+    },
+    "_noloc_item_Hellion \"Copse Camo\" Pistol": {
+      "en": "Hellion \"Copse Camo\" Pistol",
+      "tr": "Hellion \"Copse Camo\" Pistol"
+    },
+    "_noloc_item_Hellion \"Dire Camo\" Pistol": {
+      "en": "Hellion \"Dire Camo\" Pistol",
+      "tr": "Hellion \"Dire Camo\" Pistol"
+    },
     "_noloc_item_Hellion \"Esquire\" Pistol": {
       "en": "Hellion \"Esquire\" Pistol",
       "tr": "Hellion \"Esquire\" Pistol"
@@ -13799,6 +13811,10 @@
     "_noloc_item_Hellion \"Primetime\" Pistol": {
       "en": "Hellion \"Primetime\" Pistol",
       "tr": "Hellion \"Primetime\" Pistol"
+    },
+    "_noloc_item_Hellion \"Urban Camo\" Pistol": {
+      "en": "Hellion \"Urban Camo\" Pistol",
+      "tr": "Hellion \"Urban Camo\" Pistol"
     },
     "_noloc_item_Hellion Pistol": {
       "en": "Hellion Pistol",
@@ -13968,6 +13984,14 @@
       "en": "MaxLift Tractor Beam",
       "tr": "MaxLift Tractor Beam"
     },
+    "_noloc_item_Model-K2 \"Adder Camo\" Rifle": {
+      "en": "Model-K2 \"Adder Camo\" Rifle",
+      "tr": "Model-K2 \"Adder Camo\" Rifle"
+    },
+    "_noloc_item_Model-K2 \"Copse Camo\" Rifle": {
+      "en": "Model-K2 \"Copse Camo\" Rifle",
+      "tr": "Model-K2 \"Copse Camo\" Rifle"
+    },
     "_noloc_item_Model-K2 \"Dark Gray\" Rifle": {
       "en": "Model-K2 \"Dark Gray\" Rifle",
       "tr": "Model-K2 \"Dark Gray\" Rifle"
@@ -13976,6 +14000,10 @@
       "en": "Model-K2 \"Dark Matter\" Rifle",
       "tr": "Model-K2 \"Dark Matter\" Rifle"
     },
+    "_noloc_item_Model-K2 \"Dire Camo\" Rifle": {
+      "en": "Model-K2 \"Dire Camo\" Rifle",
+      "tr": "Model-K2 \"Dire Camo\" Rifle"
+    },
     "_noloc_item_Model-K2 \"Metallic Gray\" Rifle": {
       "en": "Model-K2 \"Metallic Gray\" Rifle",
       "tr": "Model-K2 \"Metallic Gray\" Rifle"
@@ -13983,6 +14011,10 @@
     "_noloc_item_Model-K2 \"Red and Black\" Rifle": {
       "en": "Model-K2 \"Red and Black\" Rifle",
       "tr": "Model-K2 \"Red and Black\" Rifle"
+    },
+    "_noloc_item_Model-K2 \"Urban Camo\" Rifle": {
+      "en": "Model-K2 \"Urban Camo\" Rifle",
+      "tr": "Model-K2 \"Urban Camo\" Rifle"
     },
     "_noloc_item_Model-K2 Rifle": {
       "en": "Model-K2 Rifle",
