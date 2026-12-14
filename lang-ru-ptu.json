@@ -1,16 +1,16 @@
 {
-  "version": "5.0.0-ptu.13405004",
+  "version": "5.0.0-ptu.13429580",
   "sourceLanguage": "en",
   "targetLanguage": "ru",
-  "keyCount": 5198,
+  "keyCount": 5210,
   "stats": {
-    "total": 5198,
-    "translated": 3227,
+    "total": 5210,
+    "translated": 3230,
     "missing": 2,
-    "noLocKey": 1895,
+    "noLocKey": 1904,
     "placeholderFallback": 74,
     "lengthFallback": 0,
-    "mismatch": 272,
+    "mismatch": 271,
     "communityUiHits": 0,
     "communityUiUnknown": 0,
     "communityUiOverridden": 0,
@@ -20,7 +20,6 @@
       "UDM_LocalDelivery_desc"
     ],
     "mismatchKeys": [
-      "CFP_Delivery_Outpost_Multi_title_001",
       "CFP_SecurityPatrol_E_Desc_001",
       "CFP_SecurityPatrol_H_Desc_001",
       "CFP_SecurityPatrol_M_Desc_001",
@@ -1909,7 +1908,7 @@
       "tr": "ДОСТАВКА МЕЖДУ АВАНПОСТАМИ\\n([DESTINATION])"
     },
     "CFP_Delivery_Outpost_Multi_title_001": {
-      "en": "Inter-Outpost Delivery at Jackson's Swap - Multiple Boxes",
+      "en": "Inter-Outpost Delivery at [DESTINATION] - Multiple Boxes",
       "tr": "ДОСТАВКА НЕСКОЛЬКИХ КОРОБОК МЕЖДУ АВАНПОСТАМИ\\n([DESTINATION])"
     },
     "Intersec_ShipWaveAttack_S_Van_Title_001": {
@@ -4162,7 +4161,7 @@
     },
     "Hockrow_RecoverItem_Teachs_Title_001": {
       "en": "Tools Stolen from Teach's",
-      "tr": "ИНСТРУМЕНТЫ, УКРАДЕННЫЕ ИЗ TEACH'S"
+      "tr": "УКРАДЕНЫ ИНСТРУМЕНТЫ ИЗ TEACH'S"
     },
     "Eckhart_EscortShips_S_title": {
       "en": "Top Tier Operator Needed",
@@ -5694,7 +5693,7 @@
     },
     "Battaglia_RPT_ScanMine_05_desc": {
       "en": "*********** People's Alliance ***********\\n******/ 'Stronger When United' /******\\n\\nRE: Efficient Miners Wanted\\n\\nWORK BRIEF: \\nNeed your help with something. If you could harvest [RESOURCES] [MINEABLETYPE]</EM4>, that would really help out our understanding of the current mineral levels in the system. [RARITY]\\n\\nAlso, if you're stuck of where to look or new to mining, <EM4>the United Resource Workers wrote a helpful journal that you should check out. It's in your mobi.</EM4>\\n\\nThanks in advance.\\n\\nPAYMENT:\\nStandard listed rate upon full area scan confirmation and extraction.\\n\\nAUTHORIZATION:\\nBattaglia, Recco",
-      "tr": "*********** People's Alliance ***********\\n******/ \"Сила — в единстве\" /******\\n\\nRE: Требуются умелые шахтёры\\n\\nОПИСАНИЕ РАБОТЫ: \\nМне нужна твоя помощь кое в чём. Если добудешь [RESOURCES] ([MINEABLETYPE])</EM4>, это очень помогло бы нам понять текущий уровень минералов в системе. [RARITY]\\n\\nИ ещё: если не знаешь, где искать, или в добыче новичок, <EM4>United Resource Workers составили полезный справочник — загляни в него. Он у тебя в mobi.</EM4>\\n\\nЗаранее спасибо.\\n\\nОПЛАТА:\\nСтандартная оплата по факту подтверждения полного сканирования области и добычи.\\n\\nОДОБРЕНО:\\nБатталья, Рекко"
+      "tr": "*********** People's Alliance ***********\\n******/ \"Сила — в единстве\" /******\\n\\nRE: Требуются умелые шахтёры\\n\\nОПИСАНИЕ РАБОТЫ: \\nМне нужна твоя помощь кое в чём. Если добудешь <EM4>[RESOURCES] ([MINEABLETYPE])</EM4>, это очень помогло бы нам понять текущий уровень минералов в системе. [RARITY]\\n\\nИ ещё: если не знаешь, где искать, или в добыче новичок, <EM4>United Resource Workers составили полезный справочник — загляни в него. Он у тебя в mobi.</EM4>\\n\\nЗаранее спасибо.\\n\\nОПЛАТА:\\nСтандартная оплата по факту подтверждения полного сканирования области и добычи.\\n\\nОДОБРЕНО:\\nБатталья, Рекко"
     },
     "Headhunters_DefendLocation_VE_Desc_001": {
       "en": "Headhunters flying in and out of <EM4>[LOCATION]</EM4> are being harassed by some aggressive upstarts. Need them dealt with before they become a real pain in the ass.   \\n\\nGet there and I’ll update you on what these pests are doing so you can hunt ‘em down. \\n\\nClear ‘em all out I’ll throw <EM4>2 Council Scrip</EM4> to whoever accepted this gig as a bonus.\\n\\n- Stows",
@@ -6078,7 +6077,7 @@
     },
     "Local_ResourceGathering_GroundVehicleMining_LowQuantity_Desc_001": {
       "en": "Looking for Glacosite for emergency homestead repair. Get it to <EM4>[DESTINATION]<EM4> and you'd be saving our lives.\\n\\nThanks,\\n<EM4>[OWNER]</EM4>",
-      "tr": "Нужен глакосит (Glacosite) для срочного ремонта усадьбы. Доставьте его в локацию <EM4>[DESTINATION]<EM4> — и вы спасёте нам жизнь.\\n\\nСпасибо,\\n<EM4>[OWNER]</EM4>"
+      "tr": "Нужен глакосит (Glacosite) для срочного ремонта усадьбы. Доставьте его в локацию <EM4>[DESTINATION]</EM4> — и вы спасёте нам жизнь.\\n\\nСпасибо,\\n<EM4>[OWNER]</EM4>"
     },
     "Local_DeliverySingleToMulti_2Items_Desc_002": {
       "en": "Need a favor,\\n\\nLet's make this quick - I got a bunch of stock I need delivered quickly and efficiently. My buyers are on a pretty tight schedule.\\n\\nThere are two storage warehouses registered for the buyers to collect from, I just need someone to head to <EM4>[LOCATION]</EM4>, pick up the <EM4>1 SCU cargo containers</EM4> with a <EM4>handheld tractor beam</EM4>, and drop 'em off on my behalf. Simple job. No questions.\\n\\nLet me know.",
@@ -6266,7 +6265,7 @@
     },
     "Covalex_HaulCargo_AToB_Nyx_MassResource_Reverse_L_Desc_001": {
       "en": "It's your favorite Logistics Coordinator again.\\n\\nInterested in a trip to [DESTINATION]</EM4>? There are a fair number of boxes at <EM4>[LOCATION] that need to be shuttled up there. \\n\\nThis contract will need a <EM4>handheld tractor beam</EM4> and a ship that can carry <EM4>16 SCU cargo containers</EM4>. \\n\\nYou probably won't need it, but best of luck just in case!\\n\\nElla Tieno\\nJr. Logistics Coordinator\\nCovalex Shipping\\n'Anything you need, anywhere you need it.'",
-      "tr": "Это снова ваш любимый координатор по логистике.\\n\\nКак насчёт рейса в локацию [DESTINATION]</EM4>? В локации <EM4>[LOCATION] скопилось немало ящиков, которые нужно туда переправить. \\n\\nДля этого контракта понадобятся <EM4>ручной тяговый луч</EM4> и корабль, способный перевозить <EM4>грузовые контейнеры объёмом [MAX_SCU]</EM4>. \\n\\nВряд ли понадобится, но на всякий случай — удачи!\\n\\nЭлла Тиено\\nМладший координатор по логистике\\nCovalex Shipping\\n\"Что угодно — куда угодно\""
+      "tr": "Это снова ваш любимый координатор по логистике.\\n\\nКак насчёт рейса в локацию <EM4>[DESTINATION]</EM4>? В локации <EM4>[LOCATION]</EM4> скопилось немало ящиков, которые нужно туда переправить. \\n\\nДля этого контракта понадобятся <EM4>ручной тяговый луч</EM4> и корабль, способный перевозить <EM4>грузовые контейнеры объёмом [MAX_SCU]</EM4>. \\n\\nВряд ли понадобится, но на всякий случай — удачи!\\n\\nЭлла Тиено\\nМладший координатор по логистике\\nCovalex Shipping\\n\"Что угодно — куда угодно\""
     },
     "Covalex_HaulCargo_1to3_AidConstruction_Reverse_L_Desc_001": {
       "en": "Hi,\\n\\nJust got pinged that we finally have a complete order at  <EM4>[LOCATION]</EM4> that is ready to be delivered. Everything is going to a few different spots, so it'll take a bit of extra time to finish, but still not too bad if you compare having to fly stuff across the entire galaxy.\\n\\nHopefully you have a <EM4>handheld tractor beam</EM4> and a ship that can fit <EM4>16 SCU cargo containers</EM4>. \\n\\nI will be cheering you on from my desk,\\n\\nElla Tieno \\nJr. Logistics Coordinator \\nCovalex Shipping   \\n'Anything you need, anywhere you need it.'",
@@ -6754,7 +6753,7 @@
     },
     "Battaglia_RPT_ScanMine_06_desc": {
       "en": "*********** People's Alliance ***********\\n******/ 'Stronger When United' /******\\n\\nRE: Mining and Data Collection\\n\\nWORK BRIEF: \\nHave a big one for you today. Need you to get down there and mine [RESOURCES] [MINEABLETYPE]</EM4> and relay your stats back to us. I'm looking to pull together some findings from various miners around the system. [RARITY]\\n\\nAlso, if you're stuck of where to look or new to mining, <EM4>the United Resource Workers wrote a helpful journal that you should check out. It's in your mobi.</EM4>\\n\\nLet me know if you’re up for it.\\n\\nPAYMENT:\\nStandard listed rate upon full area scan confirmation and extraction.\\n\\nAUTHORIZATION:\\nBattaglia, Recco",
-      "tr": "*********** People's Alliance ***********\\n******/ \"Сила — в единстве\" /******\\n\\nRE: Добыча и сбор данных\\n\\nОПИСАНИЕ РАБОТЫ: \\nСегодня для тебя есть большое дело. Нужно отправиться туда, добыть [RESOURCES] ([MINEABLETYPE])</EM4> и передать нам свою статистику. Я собираю сведения от разных шахтёров по всей системе. [RARITY]\\n\\nИ ещё: если не знаешь, где искать, или в добыче новичок, <EM4>United Resource Workers составили полезный справочник — загляни в него. Он у тебя в mobi.</EM4>\\n\\nДай знать, если возьмёшься.\\n\\nОПЛАТА:\\nСтандартная оплата по факту подтверждения полного сканирования области и добычи.\\n\\nОДОБРЕНО:\\nБатталья, Рекко"
+      "tr": "*********** People's Alliance ***********\\n******/ \"Сила — в единстве\" /******\\n\\nRE: Добыча и сбор данных\\n\\nОПИСАНИЕ РАБОТЫ: \\nСегодня для тебя есть большое дело. Нужно отправиться туда, добыть <EM4>[RESOURCES] ([MINEABLETYPE])</EM4> и передать нам свою статистику. Я собираю сведения от разных шахтёров по всей системе. [RARITY]\\n\\nИ ещё: если не знаешь, где искать, или в добыче новичок, <EM4>United Resource Workers составили полезный справочник — загляни в него. Он у тебя в mobi.</EM4>\\n\\nДай знать, если возьмёшься.\\n\\nОПЛАТА:\\nСтандартная оплата по факту подтверждения полного сканирования области и добычи.\\n\\nОДОБРЕНО:\\nБатталья, Рекко"
     },
     "Battaglia_RPT_ScanMine_Mole_desc": {
       "en": "*********** People's Alliance ***********\\n******/ 'Stronger When United' /******\\n\\nRE: Mining and MOLE\\n\\nWORK BRIEF: \\nAnother special job for you with an extra special payout. Like the previous jobs, I need you to find and extract <EM4> [RESOURCES] [MINEABLETYPE]</EM4> and relay your stats back to us. [RARITY] \\n\\nI can't even tell you how helpful your work has been in the past so I've arranged an extra special payout for this one. [RARITY]\\n\\nBy this point you know what you're doing but just going to remind you that <EM4>the United Resource Workers' mining journal on your mobi is great if you're stuck.</EM4>\\n\\nLet me know if you’re up for it.\\n\\nPAYMENT:\\nYou'll receive a custom ARGO MOLE as payment for all your help.\\n\\nAUTHORIZATION:\\nBattaglia, Recco",
@@ -8102,7 +8101,7 @@
     },
     "Local_ResourceGathering_GroundVehicleMining_LowQuantity_Desc_002": {
       "en": "My entire workshop precursor system crapped out thanks to a random solar flare, leaving me hoping there's someone out there who could source some Feynmaline and get it to <EM4>[DESTINATION]<~EM4>.\\n\\nReach out to me if you can.\\n\\nCheers!\\n<EM4>[OWNER]</EM4>",
-      "tr": "Из-за случайной солнечной вспышки накрылась вся прекурсорная система моей мастерской, и остаётся только надеяться, что найдётся кто-нибудь, кто раздобудет фейнмалин (Feynmaline) и доставит его в локацию <EM4>[DESTINATION]<~EM4>.\\n\\nСвяжитесь со мной, если сможете.\\n\\nВсего доброго!\\n<EM4>[OWNER]</EM4>"
+      "tr": "Из-за случайной солнечной вспышки накрылась вся прекурсорная система моей мастерской, и остаётся только надеяться, что найдётся кто-нибудь, кто раздобудет фейнмалин (Feynmaline) и доставит его в локацию <EM4>[DESTINATION]</EM4>.\\n\\nСвяжитесь со мной, если сможете.\\n\\nВсего доброго!\\n<EM4>[OWNER]</EM4>"
     },
     "Headhunters_SecurityPatrol_M_Desc_001": {
       "en": "The local Clip wants current intel on several of our sectors. Not sure what they’re looking for but I’m not about to ask. My job is to find someone willing to swing through and scan these locations. You available? \\n\\nAll you need to do is head to the <EM4>location marker</EM4> on your HUD, run a scan, and if it’s clear, move to the next spot. If you run into any issues, take care of it. \\n\\nAin’t sound too tough now does it? Plus, I'll give the main contractor a bonus <EM4>8 Council Scrip</EM4> as thanks. \\n\\nStows out.",
@@ -12000,6 +11999,10 @@
       "en": "Vanduul Stinger",
       "tr": "Vanduul Stinger"
     },
+    "vehicle_NameVNCL_Mauler": {
+      "en": "Vanduul Mauler Destroyer",
+      "tr": "Vanduul Mauler Destroyer"
+    },
     "_noloc_ship_@vehicle_NameVNCL_King_Hunter": {
       "en": "@vehicle_NameVNCL_King_Hunter",
       "tr": "@vehicle_NameVNCL_King_Hunter"
@@ -12104,13 +12107,13 @@
       "en": "Hornet F7A Mk II PYAM Exec",
       "tr": "Hornet F7A Mk II PYAM Exec"
     },
+    "vehicle_NameRSI_Polaris_Collector_Military": {
+      "en": "RSI Polaris Wikelo Special",
+      "tr": "RSI Polaris Wikelo Special"
+    },
     "vehicle_NameRSI_Scorpius_Collector_Stealth": {
       "en": "RSI Scorpius Wikelo Sneak Special",
       "tr": "RSI Scorpius Wikelo Sneak Special"
-    },
-    "vehicle_NameVNCL_Mauler": {
-      "en": "Vanduul Mauler Destroyer",
-      "tr": "Vanduul Mauler Destroyer"
     },
     "vehicle_NameDRAK_Ironclad": {
       "en": "Drake Ironclad",
@@ -14344,9 +14347,25 @@
       "en": "Singe Cannon (S3)",
       "tr": "Singe Cannon (S3)"
     },
+    "_noloc_item_Skarnov \"Ferrite\" Rifle": {
+      "en": "Skarnov \"Ferrite\" Rifle",
+      "tr": "Skarnov \"Ferrite\" Rifle"
+    },
     "_noloc_item_Skarnov \"Raider Camo\" Rifle": {
       "en": "Skarnov \"Raider Camo\" Rifle",
       "tr": "Skarnov \"Raider Camo\" Rifle"
+    },
+    "_noloc_item_Skarnov \"Relay\" Rifle": {
+      "en": "Skarnov \"Relay\" Rifle",
+      "tr": "Skarnov \"Relay\" Rifle"
+    },
+    "_noloc_item_Skarnov \"Sparkplug\" Rifle": {
+      "en": "Skarnov \"Sparkplug\" Rifle",
+      "tr": "Skarnov \"Sparkplug\" Rifle"
+    },
+    "_noloc_item_Skarnov Rifle": {
+      "en": "Skarnov Rifle",
+      "tr": "Skarnov Rifle"
     },
     "_noloc_item_Sledge I Mass Driver Cannon": {
       "en": "Sledge I Mass Driver Cannon",
@@ -14408,9 +14427,25 @@
       "en": "Vendetta HMG",
       "tr": "Vendetta HMG"
     },
+    "_noloc_item_Verdict \"Adder Camo\" LMG": {
+      "en": "Verdict \"Adder Camo\" LMG",
+      "tr": "Verdict \"Adder Camo\" LMG"
+    },
     "_noloc_item_Verdict \"Barricade\" LMG": {
       "en": "Verdict \"Barricade\" LMG",
       "tr": "Verdict \"Barricade\" LMG"
+    },
+    "_noloc_item_Verdict \"Copse Camo\" LMG": {
+      "en": "Verdict \"Copse Camo\" LMG",
+      "tr": "Verdict \"Copse Camo\" LMG"
+    },
+    "_noloc_item_Verdict \"Derivation\" LMG": {
+      "en": "Verdict \"Derivation\" LMG",
+      "tr": "Verdict \"Derivation\" LMG"
+    },
+    "_noloc_item_Verdict \"Dire Camo\" LMG": {
+      "en": "Verdict \"Dire Camo\" LMG",
+      "tr": "Verdict \"Dire Camo\" LMG"
     },
     "_noloc_item_Verdict \"Memoir\" LMG": {
       "en": "Verdict \"Memoir\" LMG",
@@ -14419,6 +14454,10 @@
     "_noloc_item_Verdict \"Rancor\" LMG": {
       "en": "Verdict \"Rancor\" LMG",
       "tr": "Verdict \"Rancor\" LMG"
+    },
+    "_noloc_item_Verdict \"Urban Camo\" LMG": {
+      "en": "Verdict \"Urban Camo\" LMG",
+      "tr": "Verdict \"Urban Camo\" LMG"
     },
     "_noloc_item_Verdict LMG": {
       "en": "Verdict LMG",
@@ -20460,6 +20499,14 @@
       "en": "Tungsten (Ore)",
       "tr": "Tungsten (Ore)"
     },
+    "RepStanding_Rank0": {
+      "en": "Applicant",
+      "tr": "КАНДИДАТ"
+    },
+    "RepStanding_Rank6": {
+      "en": "Rank VI",
+      "tr": "РАНГ VI"
+    },
     "items_commodities_saldynium_ore": {
       "en": "Saldynium (Ore)",
       "tr": "Saldynium (Ore)"
@@ -20508,10 +20555,6 @@
       "en": "Savrilium",
       "tr": "Savrilium"
     },
-    "items_commodities_marokgem": {
-      "en": "Marok Gem",
-      "tr": "Marok Gem"
-    },
     "items_commodities_gatalafungi": {
       "en": "Gatala Fungi",
       "tr": "Gatala Fungi"
@@ -20519,6 +20562,10 @@
     "items_commodities_pouchweed": {
       "en": "Pouchweed",
       "tr": "Pouchweed"
+    },
+    "items_commodities_marokgem": {
+      "en": "Marok Gem",
+      "tr": "Marok Gem"
     },
     "items_commodities_quasigrazeregg": {
       "en": "Desert Quasi Grazer Egg",
