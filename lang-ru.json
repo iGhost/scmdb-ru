@@ -1,20 +1,20 @@
 {
-  "version": "5.0.0-live.13468618",
+  "version": "5.0.0-live.13486822",
   "sourceLanguage": "en",
   "targetLanguage": "ru",
-  "keyCount": 5164,
+  "keyCount": 5284,
   "stats": {
-    "total": 5164,
+    "total": 5284,
     "translated": 3184,
     "missing": 2,
-    "noLocKey": 1904,
+    "noLocKey": 2024,
     "placeholderFallback": 74,
     "lengthFallback": 0,
     "mismatch": 259,
     "communityUiHits": 0,
     "communityUiUnknown": 0,
     "communityUiOverridden": 0,
-    "uiUntranslated": 60,
+    "uiUntranslated": 80,
     "missingKeys": [
       "CriminalGuild_RepUI_Name",
       "UDM_LocalDelivery_desc"
@@ -284,10 +284,20 @@
     "communityUiUnknownKeys": [],
     "communityUiOverriddenKeys": [],
     "uiUntranslatedKeys": [
+      "scmdb_ui_board_accept_at",
+      "scmdb_ui_board_also",
+      "scmdb_ui_board_career_note",
+      "scmdb_ui_board_notice_note",
+      "scmdb_ui_board_noticeboard",
+      "scmdb_ui_board_reach",
+      "scmdb_ui_board_terminal",
       "scmdb_ui_fab_dismantle_blacklist_filter_exclude_tt",
       "scmdb_ui_fab_dismantle_blacklist_filter_include_tt",
       "scmdb_ui_fab_dismantle_blacklist_filter_off_tt",
       "scmdb_ui_fab_dismantle_blacklist_material_tt",
+      "scmdb_ui_fab_dismantle_blacklist_note",
+      "scmdb_ui_fab_dismantle_blacklist_note_short",
+      "scmdb_ui_fab_dismantle_blacklist_note_tt",
       "scmdb_ui_fab_preset_base",
       "scmdb_ui_fab_preset_base_tt",
       "scmdb_ui_fab_preset_max",
@@ -303,8 +313,14 @@
       "scmdb_ui_fab_slider_snap",
       "scmdb_ui_fab_slider_snap_tt",
       "scmdb_ui_stat_ammo_speed",
+      "scmdb_ui_stat_biochemical_dmg_per_shot",
+      "scmdb_ui_stat_detonation_suffix",
+      "scmdb_ui_stat_distortion_dmg_per_shot",
+      "scmdb_ui_stat_dmg_per_shot",
       "scmdb_ui_stat_dps",
+      "scmdb_ui_stat_energy_dmg_per_shot",
       "scmdb_ui_stat_fire_rate",
+      "scmdb_ui_stat_heat_per_shot",
       "scmdb_ui_stat_mag_tt",
       "scmdb_ui_stat_phys_dmg_per_shot",
       "scmdb_ui_stat_range_suffix",
@@ -312,11 +328,14 @@
       "scmdb_ui_stat_recoil_smooth",
       "scmdb_ui_stat_recoil_yaw",
       "scmdb_ui_stat_spread",
+      "scmdb_ui_stat_stun_dmg_per_shot",
+      "scmdb_ui_stat_thermal_dmg_per_shot",
       "scmdb_ui_tag_ace",
       "scmdb_ui_tag_ace_suppressed",
       "scmdb_ui_tag_ace_suppressed_full",
       "scmdb_ui_tag_ace_suppressed_tt",
       "scmdb_ui_tag_ace_tt",
+      "scmdb_ui_tag_board",
       "scmdb_ui_tag_cargo_tt",
       "scmdb_ui_tag_chain",
       "scmdb_ui_tag_chain_member_tt",
@@ -333,6 +352,7 @@
       "scmdb_ui_tag_multi_tt",
       "scmdb_ui_tag_new",
       "scmdb_ui_tag_new_tt",
+      "scmdb_ui_tag_notice",
       "scmdb_ui_tag_prereq",
       "scmdb_ui_tag_ship_friendly_tt",
       "scmdb_ui_tag_ship_hostile_tt",
@@ -20875,6 +20895,42 @@
       "en": "Part of a mission chain",
       "tr": "Part of a mission chain"
     },
+    "scmdb_ui_tag_board": {
+      "en": "BOARD",
+      "tr": "BOARD"
+    },
+    "scmdb_ui_tag_notice": {
+      "en": "NOTICE",
+      "tr": "NOTICE"
+    },
+    "scmdb_ui_board_accept_at": {
+      "en": "Accept at",
+      "tr": "Accept at"
+    },
+    "scmdb_ui_board_also": {
+      "en": "also",
+      "tr": "also"
+    },
+    "scmdb_ui_board_reach": {
+      "en": "Reach",
+      "tr": "Reach"
+    },
+    "scmdb_ui_board_noticeboard": {
+      "en": "Noticeboard",
+      "tr": "Noticeboard"
+    },
+    "scmdb_ui_board_terminal": {
+      "en": "Guild terminal",
+      "tr": "Guild terminal"
+    },
+    "scmdb_ui_board_notice_note": {
+      "en": "Taken from the noticeboard, not in the mobiGlas.",
+      "tr": "Taken from the noticeboard, not in the mobiGlas."
+    },
+    "scmdb_ui_board_career_note": {
+      "en": "Taken at the guild terminal, not in the mobiGlas.",
+      "tr": "Taken at the guild terminal, not in the mobiGlas."
+    },
     "scmdb_ui_tag_min": {
       "en": "MIN",
       "tr": "MIN"
@@ -20955,6 +21011,18 @@
       "en": "Hiding recipes with non-returning materials. Click to clear.",
       "tr": "Hiding recipes with non-returning materials. Click to clear."
     },
+    "scmdb_ui_fab_dismantle_blacklist_note": {
+      "en": "Some materials in this recipe are on the dismantle blacklist - {materials} - and won't be recovered when you take the item apart.",
+      "tr": "Some materials in this recipe are on the dismantle blacklist - {materials} - and won't be recovered when you take the item apart."
+    },
+    "scmdb_ui_fab_dismantle_blacklist_note_tt": {
+      "en": "These materials won't be returned when you dismantle the crafted item. Plan your sourcing accordingly.",
+      "tr": "These materials won't be returned when you dismantle the crafted item. Plan your sourcing accordingly."
+    },
+    "scmdb_ui_fab_dismantle_blacklist_note_short": {
+      "en": "Some materials are blacklisted and won't be returned on dismantle.",
+      "tr": "Some materials are blacklisted and won't be returned on dismantle."
+    },
     "scmdb_ui_stat_fire_rate": {
       "en": "Fire Rate",
       "tr": "Fire Rate"
@@ -20963,9 +21031,41 @@
       "en": "DPS",
       "tr": "DPS"
     },
+    "scmdb_ui_stat_dmg_per_shot": {
+      "en": "Damage / Shot",
+      "tr": "Damage / Shot"
+    },
     "scmdb_ui_stat_phys_dmg_per_shot": {
       "en": "Physical Damage / Shot",
       "tr": "Physical Damage / Shot"
+    },
+    "scmdb_ui_stat_energy_dmg_per_shot": {
+      "en": "Energy Damage / Shot",
+      "tr": "Energy Damage / Shot"
+    },
+    "scmdb_ui_stat_distortion_dmg_per_shot": {
+      "en": "Distortion Damage / Shot",
+      "tr": "Distortion Damage / Shot"
+    },
+    "scmdb_ui_stat_thermal_dmg_per_shot": {
+      "en": "Thermal Damage / Shot",
+      "tr": "Thermal Damage / Shot"
+    },
+    "scmdb_ui_stat_biochemical_dmg_per_shot": {
+      "en": "Biochemical Damage / Shot",
+      "tr": "Biochemical Damage / Shot"
+    },
+    "scmdb_ui_stat_stun_dmg_per_shot": {
+      "en": "Stun Damage / Shot",
+      "tr": "Stun Damage / Shot"
+    },
+    "scmdb_ui_stat_detonation_suffix": {
+      "en": "(detonation)",
+      "tr": "(detonation)"
+    },
+    "scmdb_ui_stat_heat_per_shot": {
+      "en": "Heat / Shot",
+      "tr": "Heat / Shot"
     },
     "scmdb_ui_stat_recoil_pitch": {
       "en": "Recoil Pitch",
@@ -21002,6 +21102,406 @@
     "scmdb_ui_unit_ms": {
       "en": "m/s",
       "tr": "m/s"
+    },
+    "_noloc_manufacturer_ACOM": {
+      "en": "ACOM",
+      "tr": "ACOM"
+    },
+    "_noloc_manufacturer_Ace Astrogation": {
+      "en": "Ace Astrogation",
+      "tr": "Ace Astrogation"
+    },
+    "_noloc_manufacturer_Aegis Dynamics": {
+      "en": "Aegis Dynamics",
+      "tr": "Aegis Dynamics"
+    },
+    "_noloc_manufacturer_Amon & Reese Co.": {
+      "en": "Amon & Reese Co.",
+      "tr": "Amon & Reese Co."
+    },
+    "_noloc_manufacturer_Aopoa": {
+      "en": "Aopoa",
+      "tr": "Aopoa"
+    },
+    "_noloc_manufacturer_Apocalypse Arms": {
+      "en": "Apocalypse Arms",
+      "tr": "Apocalypse Arms"
+    },
+    "_noloc_manufacturer_Argo Astronautics": {
+      "en": "Argo Astronautics",
+      "tr": "Argo Astronautics"
+    },
+    "_noloc_manufacturer_ArmaMod": {
+      "en": "ArmaMod",
+      "tr": "ArmaMod"
+    },
+    "_noloc_manufacturer_Ascension Astro": {
+      "en": "Ascension Astro",
+      "tr": "Ascension Astro"
+    },
+    "_noloc_manufacturer_Banu": {
+      "en": "Banu",
+      "tr": "Banu"
+    },
+    "_noloc_manufacturer_Basilisk": {
+      "en": "Basilisk",
+      "tr": "Basilisk"
+    },
+    "_noloc_manufacturer_Behring": {
+      "en": "Behring",
+      "tr": "Behring"
+    },
+    "_noloc_manufacturer_Blue Triangle Inc.": {
+      "en": "Blue Triangle Inc.",
+      "tr": "Blue Triangle Inc."
+    },
+    "_noloc_manufacturer_CC's Conversions": {
+      "en": "CC's Conversions",
+      "tr": "CC's Conversions"
+    },
+    "_noloc_manufacturer_Caldera": {
+      "en": "Caldera",
+      "tr": "Caldera"
+    },
+    "_noloc_manufacturer_Chimera Communications": {
+      "en": "Chimera Communications",
+      "tr": "Chimera Communications"
+    },
+    "_noloc_manufacturer_Clark Defense Systems": {
+      "en": "Clark Defense Systems",
+      "tr": "Clark Defense Systems"
+    },
+    "_noloc_manufacturer_Curelife": {
+      "en": "Curelife",
+      "tr": "Curelife"
+    },
+    "_noloc_manufacturer_Doomsday": {
+      "en": "Doomsday",
+      "tr": "Doomsday"
+    },
+    "_noloc_manufacturer_Drake Interplanetary": {
+      "en": "Drake Interplanetary",
+      "tr": "Drake Interplanetary"
+    },
+    "_noloc_manufacturer_Esperia": {
+      "en": "Esperia",
+      "tr": "Esperia"
+    },
+    "_noloc_manufacturer_GNP": {
+      "en": "GNP",
+      "tr": "GNP"
+    },
+    "_noloc_manufacturer_Gallenson Tactical Systems": {
+      "en": "Gallenson Tactical Systems",
+      "tr": "Gallenson Tactical Systems"
+    },
+    "_noloc_manufacturer_Gemini": {
+      "en": "Gemini",
+      "tr": "Gemini"
+    },
+    "_noloc_manufacturer_Gorgon Defender Industries": {
+      "en": "Gorgon Defender Industries",
+      "tr": "Gorgon Defender Industries"
+    },
+    "_noloc_manufacturer_Greycat Industrial": {
+      "en": "Greycat Industrial",
+      "tr": "Greycat Industrial"
+    },
+    "_noloc_manufacturer_Gyson Inc.": {
+      "en": "Gyson Inc.",
+      "tr": "Gyson Inc."
+    },
+    "_noloc_manufacturer_Hardin Tactical": {
+      "en": "Hardin Tactical",
+      "tr": "Hardin Tactical"
+    },
+    "_noloc_manufacturer_Hedeby Gunworks": {
+      "en": "Hedeby Gunworks",
+      "tr": "Hedeby Gunworks"
+    },
+    "_noloc_manufacturer_J-Span": {
+      "en": "J-Span",
+      "tr": "J-Span"
+    },
+    "_noloc_manufacturer_Joker Engineering": {
+      "en": "Joker Engineering",
+      "tr": "Joker Engineering"
+    },
+    "_noloc_manufacturer_Juno Starwerk": {
+      "en": "Juno Starwerk",
+      "tr": "Juno Starwerk"
+    },
+    "_noloc_manufacturer_Kastak Arms": {
+      "en": "Kastak Arms",
+      "tr": "Kastak Arms"
+    },
+    "_noloc_manufacturer_Kilgore and Poole": {
+      "en": "Kilgore and Poole",
+      "tr": "Kilgore and Poole"
+    },
+    "_noloc_manufacturer_Klaus & Werner": {
+      "en": "Klaus & Werner",
+      "tr": "Klaus & Werner"
+    },
+    "_noloc_manufacturer_KnightBridge Arms": {
+      "en": "KnightBridge Arms",
+      "tr": "KnightBridge Arms"
+    },
+    "_noloc_manufacturer_Kroneg": {
+      "en": "Kroneg",
+      "tr": "Kroneg"
+    },
+    "_noloc_manufacturer_Kruger Intergalactic": {
+      "en": "Kruger Intergalactic",
+      "tr": "Kruger Intergalactic"
+    },
+    "_noloc_manufacturer_LBCO": {
+      "en": "LBCO",
+      "tr": "LBCO"
+    },
+    "_noloc_manufacturer_Lightning Power Ltd.": {
+      "en": "Lightning Power Ltd.",
+      "tr": "Lightning Power Ltd."
+    },
+    "_noloc_manufacturer_Musashi Industrial & Starflight Concern": {
+      "en": "Musashi Industrial & Starflight Concern",
+      "tr": "Musashi Industrial & Starflight Concern"
+    },
+    "_noloc_manufacturer_NV-TAC": {
+      "en": "NV-TAC",
+      "tr": "NV-TAC"
+    },
+    "_noloc_manufacturer_Nav-E7 Gadgets": {
+      "en": "Nav-E7 Gadgets",
+      "tr": "Nav-E7 Gadgets"
+    },
+    "_noloc_manufacturer_Origin Jumpworks": {
+      "en": "Origin Jumpworks",
+      "tr": "Origin Jumpworks"
+    },
+    "_noloc_manufacturer_PH Associated Science and Development": {
+      "en": "PH Associated Science and Development",
+      "tr": "PH Associated Science and Development"
+    },
+    "_noloc_manufacturer_Quirinus Tech": {
+      "en": "Quirinus Tech",
+      "tr": "Quirinus Tech"
+    },
+    "_noloc_manufacturer_RAMP Corporation": {
+      "en": "RAMP Corporation",
+      "tr": "RAMP Corporation"
+    },
+    "_noloc_manufacturer_Roussimoff Rehabilitation Systems": {
+      "en": "Roussimoff Rehabilitation Systems",
+      "tr": "Roussimoff Rehabilitation Systems"
+    },
+    "_noloc_manufacturer_Sakura Sun": {
+      "en": "Sakura Sun",
+      "tr": "Sakura Sun"
+    },
+    "_noloc_manufacturer_Seal Corporation": {
+      "en": "Seal Corporation",
+      "tr": "Seal Corporation"
+    },
+    "_noloc_manufacturer_Syang Fabrication": {
+      "en": "Syang Fabrication",
+      "tr": "Syang Fabrication"
+    },
+    "_noloc_manufacturer_Tarsus": {
+      "en": "Tarsus",
+      "tr": "Tarsus"
+    },
+    "_noloc_manufacturer_Tehachapi": {
+      "en": "Tehachapi",
+      "tr": "Tehachapi"
+    },
+    "_noloc_manufacturer_Thermyte Concern": {
+      "en": "Thermyte Concern",
+      "tr": "Thermyte Concern"
+    },
+    "_noloc_manufacturer_Tyler Design & Tech": {
+      "en": "Tyler Design & Tech",
+      "tr": "Tyler Design & Tech"
+    },
+    "_noloc_manufacturer_UltiFlex": {
+      "en": "UltiFlex",
+      "tr": "UltiFlex"
+    },
+    "_noloc_manufacturer_VOLT": {
+      "en": "VOLT",
+      "tr": "VOLT"
+    },
+    "_noloc_manufacturer_Virgil": {
+      "en": "Virgil",
+      "tr": "Virgil"
+    },
+    "_noloc_manufacturer_Wei-Tek": {
+      "en": "Wei-Tek",
+      "tr": "Wei-Tek"
+    },
+    "_noloc_manufacturer_Wen/Cassel Propulsion": {
+      "en": "Wen/Cassel Propulsion",
+      "tr": "Wen/Cassel Propulsion"
+    },
+    "_noloc_manufacturer_WillsOp": {
+      "en": "WillsOp",
+      "tr": "WillsOp"
+    },
+    "_noloc_manufacturer_Yorm": {
+      "en": "Yorm",
+      "tr": "Yorm"
+    },
+    "_noloc_firemode_Charge": {
+      "en": "Charge",
+      "tr": "Charge"
+    },
+    "_noloc_firemode_Damage Beam": {
+      "en": "Damage Beam",
+      "tr": "Damage Beam"
+    },
+    "_noloc_firemode_Detach": {
+      "en": "Detach",
+      "tr": "Detach"
+    },
+    "_noloc_firemode_Rapid": {
+      "en": "Rapid",
+      "tr": "Rapid"
+    },
+    "_noloc_firemode_Sequence": {
+      "en": "Sequence",
+      "tr": "Sequence"
+    },
+    "_noloc_firemode_Shotgun": {
+      "en": "Shotgun",
+      "tr": "Shotgun"
+    },
+    "_noloc_firemode_Single": {
+      "en": "Single",
+      "tr": "Single"
+    },
+    "_noloc_firemode_sequence": {
+      "en": "sequence",
+      "tr": "sequence"
+    },
+    "_noloc_range_Long": {
+      "en": "Long",
+      "tr": "Long"
+    },
+    "_noloc_range_Short": {
+      "en": "Short",
+      "tr": "Short"
+    },
+    "_noloc_stat_Beam Force": {
+      "en": "Beam Force",
+      "tr": "Beam Force"
+    },
+    "_noloc_stat_Coolant Rating": {
+      "en": "Coolant Rating",
+      "tr": "Coolant Rating"
+    },
+    "_noloc_stat_Craft Speed": {
+      "en": "Craft Speed",
+      "tr": "Craft Speed"
+    },
+    "_noloc_stat_Damage Mitigation": {
+      "en": "Damage Mitigation",
+      "tr": "Damage Mitigation"
+    },
+    "_noloc_stat_Dismantle Efficiency": {
+      "en": "Dismantle Efficiency",
+      "tr": "Dismantle Efficiency"
+    },
+    "_noloc_stat_Efficiency": {
+      "en": "Efficiency",
+      "tr": "Efficiency"
+    },
+    "_noloc_stat_Full Strength Dist.": {
+      "en": "Full Strength Dist.",
+      "tr": "Full Strength Dist."
+    },
+    "_noloc_stat_Impact Force": {
+      "en": "Impact Force",
+      "tr": "Impact Force"
+    },
+    "_noloc_stat_Integrity": {
+      "en": "Integrity",
+      "tr": "Integrity"
+    },
+    "_noloc_stat_Laser Power": {
+      "en": "Laser Power",
+      "tr": "Laser Power"
+    },
+    "_noloc_stat_Max Temp": {
+      "en": "Max Temp",
+      "tr": "Max Temp"
+    },
+    "_noloc_stat_Max. Assist Distance": {
+      "en": "Max. Assist Distance",
+      "tr": "Max. Assist Distance"
+    },
+    "_noloc_stat_Max. Distance": {
+      "en": "Max. Distance",
+      "tr": "Max. Distance"
+    },
+    "_noloc_stat_Max. Shield Strength": {
+      "en": "Max. Shield Strength",
+      "tr": "Max. Shield Strength"
+    },
+    "_noloc_stat_Max. Volume": {
+      "en": "Max. Volume",
+      "tr": "Max. Volume"
+    },
+    "_noloc_stat_Min Temp": {
+      "en": "Min Temp",
+      "tr": "Min Temp"
+    },
+    "_noloc_stat_Min. Assist Distance": {
+      "en": "Min. Assist Distance",
+      "tr": "Min. Assist Distance"
+    },
+    "_noloc_stat_Power Pips": {
+      "en": "Power Pips",
+      "tr": "Power Pips"
+    },
+    "_noloc_stat_Quantum Fuel Burn": {
+      "en": "Quantum Fuel Burn",
+      "tr": "Quantum Fuel Burn"
+    },
+    "_noloc_stat_Quantum Speed": {
+      "en": "Quantum Speed",
+      "tr": "Quantum Speed"
+    },
+    "_noloc_stat_Radiation Capacity": {
+      "en": "Radiation Capacity",
+      "tr": "Radiation Capacity"
+    },
+    "_noloc_stat_Radiation Dissipation": {
+      "en": "Radiation Dissipation",
+      "tr": "Radiation Dissipation"
+    },
+    "_noloc_stat_Radius": {
+      "en": "Radius",
+      "tr": "Radius"
+    },
+    "_noloc_stat_Recoil Handling": {
+      "en": "Recoil Handling",
+      "tr": "Recoil Handling"
+    },
+    "_noloc_stat_Recoil Kick": {
+      "en": "Recoil Kick",
+      "tr": "Recoil Kick"
+    },
+    "_noloc_stat_Recoil Smoothness": {
+      "en": "Recoil Smoothness",
+      "tr": "Recoil Smoothness"
+    },
+    "_noloc_stat_Reload Speed": {
+      "en": "Reload Speed",
+      "tr": "Reload Speed"
+    },
+    "_noloc_stat_Speed": {
+      "en": "Speed",
+      "tr": "Speed"
     }
   }
 }
